@@ -4,6 +4,9 @@ BioVision AI is an end-to-end institutional web application for student registra
 
 ---
 
+## https://facerecognitionsystem-5r2i.vercel.app/
+
+---
 ## 🌟 Key Features
 
 ### 1. 🎓 Student Registration & Biometric Enrollment
@@ -143,6 +146,10 @@ Open a second terminal or command prompt in the project root:
 cd frontend
 npm run dev
 ```
+
+or Direct click on this 
+https://facerecognitionsystem-5r2i.vercel.app/
+
 > The React dashboard will start at: `http://localhost:5173`
 
 
