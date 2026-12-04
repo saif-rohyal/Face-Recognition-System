@@ -145,7 +145,6 @@ npm run dev
 ```
 > The React dashboard will start at: `http://localhost:5173`
 
-Or simply double-click **`run_backend.bat`** and **`run_frontend.bat`**!
 
 ---
 
